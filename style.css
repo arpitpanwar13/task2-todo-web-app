@@ -1,0 +1,41 @@
+body {
+    font-family: sans-serif;
+    padding: 20px;
+}
+  
+input, button {
+    padding: 5px;
+    margin: 5px 0;
+}
+  
+li {
+    margin: 5px 0;
+}
+  
+.completed .task-text{
+    text-decoration: line-through;
+}
+
+li {
+  display: flex;
+  align-items: center;
+}
+
+.circle {
+  width: 18px;
+  height: 18px;
+  border: 2px solid #333;
+  border-radius: 50%;
+  display: inline-block;
+  margin-right: 10px;
+  text-align: center;
+  font-size: 14px;
+  line-height: 16px;
+  cursor: pointer;
+}
+
+.completed .circle::after {
+  content: "✔";
+}
+
+  
